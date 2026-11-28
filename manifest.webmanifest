@@ -1,0 +1,9 @@
+{
+  "name": "Nkuna Invoice Studio",
+  "short_name": "Nkuna Invoices",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#172b35",
+  "description": "Simple, professional invoice generator for Nkuna's Clothing & Embroidery."
+}

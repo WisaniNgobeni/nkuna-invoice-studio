@@ -1,4 +1,4 @@
-const CACHE="phanlou-invoice-app-v5";
+const CACHE="phanlou-invoice-app-v6";
 const FILES=["./","./index.html","./manifest.webmanifest","./app-icon.svg"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(Promise.all([caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("phanlou-invoice-app-")&&k!==CACHE).map(k=>caches.delete(k)))),self.clients.claim()])));
